@@ -1,0 +1,17 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/minedraft
+minedraft.so
+minedraft.dylib
+minedraft.dll
+minedraft.a
+minedraft.lib
+minedraft-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
+*~

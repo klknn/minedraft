@@ -1,0 +1,18 @@
+{
+    "authors": [
+        "klknn"
+    ],
+    "dependencies": {
+        "bindbc-glfw": "~>1.0.0",
+        "bindbc-opengl": "~>1.1.0"
+    },
+    "subConfigurations": {
+        "bindbc-opengl": "dynamicBC",
+        "bindbc-glfw": "dynamicBC"
+    },
+    "buildOptions": ["betterC"],
+    "copyright": "Copyright © 2025, klknn",
+    "description": "A minimal D minecraft-like game.",
+    "license": "BSL-1.0",
+    "name": "minedraft"
+}
